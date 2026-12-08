@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELOCITY MOTORS — Premium Avtomobil Onlayn Do‘koni | 240 Ta Haqiqiy Avtomobil</title>
+  <meta name="description" content="VELOCITY MOTORS — BMW, Mercedes-Benz, Lamborghini, Ferrari, O‘zbekiston avtomobillari, Limited Edition va Elektromobillar (240 ta model). Qidiruv, taqqoslash va AI Smart Seller." />
+  <meta property="og:title" content="VELOCITY MOTORS — Premium Automotive Marketplace" />
+  <meta property="og:description" content="240 ta haqiqiy avtomobil: BMW, Mercedes-Benz, Lamborghini, Ferrari, O‘zbekiston bozori, Limited Edition va Elektromobillar." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <!-- Loading Preloader -->
+  <div id="pagePreloader" class="page-preloader" aria-hidden="true">
+    <div class="preloader-ring"></div>
+    <span style="letter-spacing: 0.25em; font-size: 0.78rem; color: #d4af37; font-weight: 700;">VELOCITY MOTORS</span>
+  </div>
+
+  <!-- Offline Status Banner -->
+  <div id="offlineBanner" class="offline-banner" role="alert" data-i18n="offlineMsg">
+    Internet aloqasi uzildi. Katalog ma’lumotlari mahalliy rejimda ko‘rsatilmoqda.
+  </div>
+
+  <!-- Sticky Glassmorphism Navbar -->
+  <header id="siteHeader" class="site-header">
+    <nav class="navbar-inner" aria-label="Main Navigation">
+      <a href="#home" class="brand-logo" data-route="home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+            <path d="M12 18L26 48L33 31L40 48L52 18" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="13" r="4" fill="#D4AF37"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <strong>VELOCITY MOTORS</strong>
+          <span data-i18n="brandSub">PREMIUM AUTO HOUSE</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active" data-route="home" data-i18n="navHome">Bosh sahifa</a></li>
+        <li><a href="#catalog" data-route="catalog" data-i18n="navCatalog">Avtomobillar</a></li>
+        <li><a href="#brands" data-route="brands" data-i18n="navBrands">Brendlar</a></li>
+        <li><a href="#electric-section" data-route="electric" data-i18n="navElectric">Elektromobillar</a></li>
+        <li><a href="#limited-section" data-route="limited" data-i18n="navLimited">Limited Edition</a></li>
+        <li><a href="#compare-section" data-route="compare" data-i18n="navCompare">Taqqoslash</a></li>
+        <li><a href="#about-section" data-route="about" data-i18n="navAbout">Biz haqimizda</a></li>
+        <li><a href="#order-section" data-route="contact" data-i18n="navContact">Aloqa</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="navSearchBtn" class="icon-action-btn" type="button" title="Search" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+
+        <button id="themeToggleBtn" class="icon-action-btn" type="button" title="Dark / Light Mode" aria-label="Toggle Theme">
+          <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <button id="navFavBtn" class="icon-action-btn" type="button" title="Favorites" aria-label="Favorites">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span id="favBadgeCount" class="badge-count" data-count="0">0</span>
+        </button>
+
+        <button id="navCartBtn" class="icon-action-btn" type="button" title="Cart & Orders" aria-label="Orders Cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span id="cartBadgeCount" class="badge-count" data-count="0">0</span>
+        </button>
+
+        <button id="navProfileBtn" class="icon-action-btn" type="button" title="Profile" aria-label="Profile">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+
+        <div class="lang-dropdown">
+          <button id="langToggleBtn" class="lang-dropdown__trigger" type="button" aria-haspopup="true" aria-expanded="false">
+            <span id="currentLangCode">UZ</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div id="langMenu" class="lang-dropdown__menu" role="menu">
+            <button type="button" data-lang="uz" class="active"><span>O‘zbekcha</span><span>UZ</span></button>
+            <button type="button" data-lang="ru"><span>Русский</span><span>RU</span></button>
+            <button type="button" data-lang="en"><span>English</span><span>EN</span></button>
+          </div>
+        </div>
+
+        <button id="hamburgerBtn" class="hamburger-btn" type="button" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="font-family: var(--font-display); letter-spacing:0.12em;">VELOCITY MOTORS</strong>
+        <button id="closeDrawerBtn" class="icon-action-btn" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-drawer__links">
+        <a href="#home" data-drawer-link data-i18n="navHome">Bosh sahifa</a>
+        <a href="#catalog" data-drawer-link data-i18n="navCatalog">Avtomobillar</a>
+        <a href="#brands" data-drawer-link data-i18n="navBrands">Brendlar</a>
+        <a href="#electric-section" data-drawer-link data-i18n="navElectric">Elektromobillar</a>
+        <a href="#limited-section" data-drawer-link data-i18n="navLimited">Limited Edition</a>
+        <a href="#compare-section" data-drawer-link data-i18n="navCompare">Taqqoslash</a>
+        <a href="#ai-seller" data-drawer-link>AI Smart Seller</a>
+        <a href="#about-section" data-drawer-link data-i18n="navAbout">Biz haqimizda</a>
+        <a href="#order-section" data-drawer-link data-i18n="navContact">Aloqa</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Section + Carousel -->
+    <section id="home" class="hero-section">
+      <div class="hero-carousel">
+        <div class="hero-content">
+          <div class="hero-content__eyebrow" data-i18n="heroEyebrow">240 TA RASMIY VA EKSKLYUZIV AVTOMOBIL</div>
+          <h1 class="hero-content__title" data-i18n="heroTitle">Mukammallik va Tezlikning Yangi Darajasi</h1>
+          <p class="hero-content__desc" data-i18n="heroDesc">
+            BMW, Mercedes-Benz, Lamborghini, Ferrari, O‘zbekiston bozori modellari, Limited Edition giperkarlar va zamonaviy elektromobillarni bir joyda ko‘ring, taqqoslang va AI maslahatchi bilan tanlang.
+          </p>
+          <div class="hero-content__cta">
+            <a href="#catalog" class="btn btn--gold" data-i18n="heroBtnCatalog">Avtomobillarni ko‘rish</a>
+            <a href="#ai-seller" class="btn btn--outline" data-i18n="heroBtnAI">AI yordamida avtomobil tanlash</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stats__item">
+              <strong id="statTotalVal">240</strong>
+              <span data-i18n="statTotal">Jami avtomobillar</span>
+            </div>
+            <div class="hero-stats__item">
+              <strong>7+</strong>
+              <span data-i18n="statBrands">Premium va milliy brendlar</span>
+            </div>
+            <div class="hero-stats__item">
+              <strong id="statEvVal">20</strong>
+              <span data-i18n="statElectric">Elektromobillar</span>
+            </div>
+            <div class="hero-stats__item">
+              <strong id="statLimitedVal">5</strong>
+              <span data-i18n="statLimited">Limited Edition</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="heroStage" class="hero-stage" aria-roledescription="carousel">
+          <div id="heroTrack" class="hero-stage__track"></div>
+          <button id="heroPrev" class="hero-stage__nav hero-stage__nav--prev" type="button" aria-label="Previous slide">&#10094;</button>
+          <button id="heroNext" class="hero-stage__nav hero-stage__nav--next" type="button" aria-label="Next slide">&#10095;</button>
+          <div id="heroDots" class="hero-stage__dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional & Special Offers Carousel -->
+    <section id="promo-section" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="promoEyebrow">MAXSUS TAKLIFLAR</span>
+          <h2 class="section-head__title" data-i18n="promoTitle">Haftaning Tanlangan Kolleksiyalari</h2>
+        </div>
+        <div class="promo-controls">
+          <button id="promoPrev" class="icon-action-btn" type="button" aria-label="Previous offer">&#10094;</button>
+          <button id="promoNext" class="icon-action-btn" type="button" aria-label="Next offer">&#10095;</button>
+        </div>
+      </div>
+      <div id="promoCarousel" class="promo-carousel">
+        <div id="promoTrack" class="promo-carousel__track"></div>
+      </div>
+    </section>
+
+    <!-- Brand Showrooms -->
+    <section id="brands" class="section-block" style="padding-top: 12px;">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="brandsEyebrow">BRENDLAR BO‘YICHA SAHIFALAR</span>
+          <h2 class="section-head__title" data-i18n="brandsTitle">Jahon va Mahalliy Avto Brendlar</h2>
+          <p class="section-head__sub" data-i18n="brandsSub">Kerakli brend yoki bozor bo‘limini tanlab, barcha avtomobillarni bir zumda ko‘ring.</p>
+        </div>
+      </div>
+      <div id="brandsGrid" class="brands-grid"></div>
+    </section>
+
+    <!-- Full 240-Car Interactive Catalog & Filters -->
+    <section id="catalog" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="catalogEyebrow">TO‘LIQ SOTUV KATALOGI</span>
+          <h2 class="section-head__title" data-i18n="catalogTitle">240 Ta Haqiqiy Avtomobil Katalogi</h2>
+          <p class="section-head__sub" data-i18n="catalogSub">Birgalikda ishlaydigan aqlli filtrlar yordamida o‘zingizga mos avtomobilni toping.</p>
+        </div>
+        <button id="clearFiltersBtn" class="btn btn--outline btn--sm" type="button" data-i18n="clearFilters">Filtrlarni tozalash</button>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-field">
+          <input id="searchInput" type="search" placeholder="Brend, model, dvigatel yoki yil bo‘yicha qidirish..." data-i18n-placeholder="searchPlaceholder" aria-label="Search vehicles" />
+        </div>
+
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="filterGroup" data-i18n="lblGroup">Kategoriya</label>
+            <select id="filterGroup">
+              <option value="all" data-i18n="optAll">Barchasi</option>
+              <option value="bmw">BMW (50)</option>
+              <option value="mercedes">Mercedes-Benz (50)</option>
+              <option value="lamborghini">Lamborghini (50)</option>
+              <option value="ferrari">Ferrari (50)</option>
+              <option value="uzbekistan">O‘zbekiston (15)</option>
+              <option value="limited">Limited Edition (5)</option>
+              <option value="electric">Elektromobillar (20)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterBrand" data-i18n="lblBrand">Brend</label>
+            <select id="filterBrand"><option value="all">Barchasi</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="filterBody" data-i18n="lblBody">Kuzov turi</label>
+            <select id="filterBody"><option value="all">Barchasi</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="filterFuel" data-i18n="lblFuel">Dvigatel / Yoqilg‘i</label>
+            <select id="filterFuel"><option value="all">Barchasi</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="filterCondition" data-i18n="lblCondition">Holati</label>
+            <select id="filterCondition">
+              <option value="all" data-i18n="optAll">Barchasi</option>
+              <option value="New" data-i18n="optNew">Yangi</option>
+              <option value="Used" data-i18n="optUsed">Ishlatilgan</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterYearMin" data-i18n="lblYearMin">Yildan</label>
+            <input id="filterYearMin" type="number" min="1960" max="2026" placeholder="1960" />
+          </div>
+          <div class="filter-field">
+            <label for="filterYearMax" data-i18n="lblYearMax">Yilgacha</label>
+            <input id="filterYearMax" type="number" min="1960" max="2026" placeholder="2025" />
+          </div>
+          <div class="filter-field">
+            <label for="filterMaxPrice" data-i18n="lblMaxPrice">Maksimal narx ($)</label>
+            <input id="filterMaxPrice" type="number" min="1000" step="1000" placeholder="100000" />
+          </div>
+          <div class="filter-field">
+            <label for="filterMinHp">Min HP</label>
+            <input id="filterMinHp" type="number" min="0" step="50" placeholder="200" />
+          </div>
+          <div class="filter-field">
+            <label for="sortSelect" data-i18n="lblSort">Saralash</label>
+            <select id="sortSelect">
+              <option value="default" data-i18n="sortDefault">Tavsiya etilgan</option>
+              <option value="price-asc" data-i18n="sortPriceAsc">Eng arzon avtomobillar</option>
+              <option value="price-desc" data-i18n="sortPriceDesc">Eng qimmat avtomobillar</option>
+              <option value="year-desc" data-i18n="sortYearDesc">Eng yangi avtomobillar</option>
+              <option value="hp-desc" data-i18n="sortHpDesc">Eng kuchli dvigatellar</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <div id="categoryPills" class="category-pills">
+            <button type="button" class="pill-btn active" data-pill="all" data-i18n="pillAll">Barchasi (240)</button>
+            <button type="button" class="pill-btn" data-pill="bmw" data-i18n="pillBmw">BMW (50)</button>
+            <button type="button" class="pill-btn" data-pill="mercedes" data-i18n="pillMercedes">Mercedes-Benz (50)</button>
+            <button type="button" class="pill-btn" data-pill="lamborghini" data-i18n="pillLamborghini">Lamborghini (50)</button>
+            <button type="button" class="pill-btn" data-pill="ferrari" data-i18n="pillFerrari">Ferrari (50)</button>
+            <button type="button" class="pill-btn" data-pill="uzbekistan" data-i18n="pillUz">O‘zbekiston (15)</button>
+            <button type="button" class="pill-btn" data-pill="limited" data-i18n="pillLimited">Limited Edition (5)</button>
+            <button type="button" class="pill-btn" data-pill="electric" data-i18n="pillElectric">Elektromobillar (20)</button>
+            <button type="button" class="pill-btn" data-pill="new-arrivals" data-i18n="pillNewArrivals">Yangi kelganlar (2025)</button>
+            <button type="button" class="pill-btn" data-pill="most-viewed" data-i18n="pillMostViewed">Eng ko‘p ko‘rilganlar</button>
+          </div>
+          <div style="font-size:0.9rem; font-weight:700; color:var(--accent-gold);">
+            <span data-i18n="resultsCount">Topilgan avtomobillar:</span>
+            <span id="resultsCountVal">240</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="catalogGrid" class="cars-grid"></div>
+      <div id="catalogPagination" class="pagination-bar"></div>
+    </section>
+
+    <!-- Limited Edition Exclusive Collection (5 Hypercars) -->
+    <section id="limited-section" class="limited-showcase">
+      <div class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-head__eyebrow" data-i18n="limitedEyebrow">EKSKLYUZIV KOLLEKSIYA</span>
+            <h2 class="section-head__title" data-i18n="limitedTitle">Limited Edition Giperkarlar (5 ta)</h2>
+            <p class="section-head__sub" data-i18n="limitedSub">Dunyo bo‘ylab cheklangan miqdorda ishlab chiqarilgan eng noyob kolleksion avtomobillar.</p>
+          </div>
+        </div>
+        <div id="limitedGrid" class="cars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Dedicated Electric Vehicles Section (20 EVs) -->
+    <section id="electric-section" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="evEyebrow">KELAJAK TEXNOLOGIYASI</span>
+          <h2 class="section-head__title" data-i18n="evTitle">Elektromobillar Kolleksiyasi (20 ta)</h2>
+          <p class="section-head__sub" data-i18n="evSub">Batareya sig‘imi, yurish masofasi va tezkor zaryadlash ko‘rsatkichlari bilan tanishing.</p>
+        </div>
+      </div>
+      <div id="electricGrid" class="cars-grid"></div>
+    </section>
+
+    <!-- Vehicle Comparison Engine -->
+    <section id="compare-section" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="compareEyebrow">TAQQOSLASH TIZIMI</span>
+          <h2 class="section-head__title" data-i18n="compareTitle">Avtomobillarni Yonma-Yon Taqqoslang</h2>
+          <p class="section-head__sub" data-i18n="compareSub">2, 3 yoki 4 ta avtomobilni tanlab, ularning narxi, quvvati, tezligi va ustunliklarini ko‘ring.</p>
+        </div>
+        <button id="clearCompareBtn" class="btn btn--outline btn--sm" type="button" data-i18n="compareClear">Taqqoslashni tozalash</button>
+      </div>
+      <div id="compareContainer"></div>
+    </section>
+
+    <!-- AI Smart Seller -->
+    <section id="ai-seller" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="aiEyebrow">SUN’IY INTELLEKT MASLAHATCHI</span>
+          <h2 class="section-head__title" data-i18n="aiTitle">AI Smart Seller — Virtual Avto Ekspert</h2>
+          <p class="section-head__sub" data-i18n="aiSub">Faqat real 240 ta katalog ma’lumotlari asosida byudjet, oilaviy qulaylik, tezlik va elektromobillar bo‘yicha aniq tavsiya beradi.</p>
+        </div>
+      </div>
+
+      <div class="ai-panel">
+        <aside class="ai-panel__sidebar">
+          <div style="display:flex; align-items:center; justify-content:space-between;">
+            <strong style="color:var(--accent-gold);">AI Smart Seller</strong>
+            <span id="aiStatusPill" class="badge badge--dark">Checking API...</span>
+          </div>
+          <p id="aiStatusNote" style="font-size:0.82rem; color:var(--text-muted); margin:0;"></p>
+          <div id="aiPromptsList" class="ai-panel__prompts"></div>
+        </aside>
+
+        <div class="ai-panel__chat">
+          <div id="aiMessages" class="ai-panel__messages" aria-live="polite"></div>
+          <form id="aiForm" class="ai-panel__form">
+            <input id="aiInput" type="text" maxlength="600" placeholder="Savolingizni yozing..." data-i18n-placeholder="aiPlaceholder" required />
+            <button type="submit" class="btn btn--gold" data-i18n="aiSend">Yuborish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Order/Contact -->
+    <section id="about-section" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="aboutEyebrow">BIZ HAQIMIZDA</span>
+          <h2 class="section-head__title" data-i18n="aboutTitle">VELOCITY MOTORS Haqida</h2>
+          <p class="section-head__sub" data-i18n="aboutDesc">VELOCITY MOTORS — dunyoning eng nufuzli sportkarlari, biznes-klass sedanlari, zamonaviy elektromobillari hamda O‘zbekiston bozoridagi ishonchli avtomobillarni birlashtirgan premium raqamli avtosalon.</p>
+        </div>
+      </div>
+      <div class="brands-grid">
+        <div class="brand-tile"><strong>240+</strong><span>Verified Fleet</span><p>BMW (50), Mercedes-Benz (50), Lamborghini (50), Ferrari (50), Uzbekistan (15), Limited (5), EV (20).</p></div>
+        <div class="brand-tile"><strong>3x</strong><span>UZ / RU / EN</span><p>Full multi-language marketplace with live currency formatting & localized AI guidance.</p></div>
+        <div class="brand-tile"><strong>100%</strong><span>Authentic Photos</span><p>Every vehicle displays verified Wikimedia Commons photography matched to its exact model.</p></div>
+        <div class="brand-tile"><strong>24/7</strong><span>Concierge Desk</span><p>Direct reservation pipeline, Telegram support, and phone consultation.</p></div>
+      </div>
+    </section>
+
+    <section id="order-section" class="section-block">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow" data-i18n="orderEyebrow">BUYURTMA VA ALOQA</span>
+          <h2 class="section-head__title" data-i18n="orderTitle">Avtomobil Buyurtma Qilish va Bog‘lanish</h2>
+          <p class="section-head__sub" data-i18n="orderSub">Formani to‘ldiring — mutaxassislarimiz siz bilan tez orada bog‘lanadi.</p>
+        </div>
+      </div>
+
+      <div class="order-layout">
+        <form id="orderForm" class="form-card" novalidate>
+          <div class="filter-field">
+            <label for="orderName" data-i18n="lblName">Ismingiz *</label>
+            <input id="orderName" type="text" required minlength="2" maxlength="80" placeholder="Azizbek Karimov" />
+          </div>
+          <div class="filter-field">
+            <label for="orderPhone" data-i18n="lblPhone">Telefon raqamingiz *</label>
+            <input id="orderPhone" type="tel" required placeholder="+998 90 123 45 67" />
+          </div>
+          <div class="filter-field">
+            <label for="orderCarSelect" data-i18n="lblSelectCar">Tanlangan avtomobil *</label>
+            <select id="orderCarSelect" required></select>
+          </div>
+          <div class="filter-field">
+            <label for="orderNote" data-i18n="lblNote">Qo‘shimcha izoh</label>
+            <textarea id="orderNote" rows="3" maxlength="400" placeholder="Test-drive, kredit yoki yetkazib berish bo‘yicha izoh..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold" data-i18n="submitOrder">Buyurtmani yuborish</button>
+          <div id="orderFeedback" style="font-size:0.88rem;" aria-live="polite"></div>
+        </form>
+
+        <div class="form-card" style="justify-content:space-between;">
+          <div>
+            <span class="section-head__eyebrow">TASHKENT FLAGSHIP SHOWROOM</span>
+            <h3 style="font-family:var(--font-display); margin:4px 0 12px; font-size:1.55rem;">VELOCITY MOTORS Concierge</h3>
+            <p style="color:var(--text-secondary); margin:0 0 18px;">Amir Temur Avenue 108, Tashkent, Uzbekistan • Open Daily 09:00 – 21:00</p>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <a href="tel:+998712007777" class="btn btn--outline" data-i18n="callSeller">Qo‘ng‘iroq qilish (+998 71 200 77 77)</a>
+              <a href="https://t.me/velocitymotors_uz" target="_blank" rel="noopener noreferrer" class="btn btn--gold" data-i18n="telegramSeller">Telegram orqali bog‘lanish</a>
+            </div>
+          </div>
+          <div style="padding:16px; border-radius:14px; background:var(--bg-secondary); border:1px solid var(--border-subtle); font-size:0.85rem; color:var(--text-muted);">
+            <strong style="color:var(--text-primary); display:block; margin-bottom:4px;">Direct Inspection & Worldwide Delivery</strong>
+            All 240 vehicles undergo multi-point technical diagnostics, VIN history verification, and insured enclosed delivery across Uzbekistan and CIS.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 404 Route View (shown only for unknown hash routes) -->
+    <section id="notFoundSection" class="section-block" style="display:none;">
+      <div class="error-404">
+        <h2 data-i18n="notFoundTitle" style="font-family:var(--font-display); font-size:2rem; color:var(--accent-gold);">404 — Sahifa topilmadi</h2>
+        <p data-i18n="notFoundDesc" style="color:var(--text-secondary);">Siz izlayotgan sahifa mavjud emas yoki ko‘chirilgan.</p>
+        <button id="backHomeBtn" type="button" class="btn btn--gold" data-i18n="backHome">Bosh sahifaga qaytish</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <strong style="font-family:var(--font-display); letter-spacing:0.12em; font-size:1.1rem;">VELOCITY MOTORS</strong>
+        <p style="color:var(--text-muted); font-size:0.86rem; margin-top:10px;">Premium Automotive Marketplace • 240 Curated Vehicles • AI Smart Seller</p>
+      </div>
+      <div>
+        <strong style="display:block; margin-bottom:10px; color:var(--accent-gold);">Showrooms</strong>
+        <div style="display:flex; flex-direction:column; gap:6px; font-size:0.86rem;">
+          <a href="#catalog" style="color:var(--text-secondary); text-decoration:none;">BMW (50) &amp; Mercedes-Benz (50)</a>
+          <a href="#catalog" style="color:var(--text-secondary); text-decoration:none;">Lamborghini (50) &amp; Ferrari (50)</a>
+          <a href="#limited-section" style="color:var(--text-secondary); text-decoration:none;">Limited Edition (5)</a>
+          <a href="#electric-section" style="color:var(--text-secondary); text-decoration:none;">Electric Vehicles (20)</a>
+        </div>
+      </div>
+      <div>
+        <strong style="display:block; margin-bottom:10px; color:var(--accent-gold);">Services</strong>
+        <div style="display:flex; flex-direction:column; gap:6px; font-size:0.86rem;">
+          <a href="#compare-section" style="color:var(--text-secondary); text-decoration:none;" data-i18n="navCompare">Taqqoslash</a>
+          <a href="#ai-seller" style="color:var(--text-secondary); text-decoration:none;">AI Smart Seller</a>
+          <a href="#order-section" style="color:var(--text-secondary); text-decoration:none;" data-i18n="navContact">Aloqa</a>
+        </div>
+      </div>
+      <div>
+        <strong style="display:block; margin-bottom:10px; color:var(--accent-gold);">Contact</strong>
+        <p style="margin:0; font-size:0.85rem; color:var(--text-secondary);">+998 71 200 77 77</p>
+        <p style="margin:4px 0 0; font-size:0.85rem; color:var(--text-secondary);">concierge@velocitymotors.uz</p>
+      </div>
+    </div>
+    <div style="max-width:1440px; margin:28px auto 0; padding-top:18px; border-top:1px solid var(--border-subtle); font-size:0.8rem; color:var(--text-muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+      <span>&copy; 2026 VELOCITY MOTORS. <span data-i18n="footerRights">Barcha huquqlar himoyalangan.</span></span>
+      <span>Images sourced via Wikimedia Commons &amp; Wikipedia under open licenses.</span>
+    </div>
+  </footer>
+
+  <!-- Car Detail Modal -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card">
+      <button id="closeDetailModal" class="modal-card__close" type="button" aria-label="Close modal">&times;</button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Collection / Favorites / Cart / Profile Modal -->
+  <div id="utilityModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="utilityModalTitle">
+    <div class="modal-card">
+      <button id="closeUtilityModal" class="modal-card__close" type="button" aria-label="Close modal">&times;</button>
+      <h2 id="utilityModalTitle" style="font-family:var(--font-display); margin-top:0;"></h2>
+      <div id="utilityModalBody"></div>
+    </div>
+  </div>
+
+  <button id="backToTopBtn" class="back-to-top" type="button" aria-label="Back to top">&#8593;</button>
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="cars-data.js"></script>
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

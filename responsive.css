@@ -1,0 +1,94 @@
+/* VELOCITY MOTORS — Responsive Stylesheet */
+
+@media (max-width: 1260px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .filter-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-carousel,
+  .promo-carousel__slide,
+  .ai-panel,
+  .order-layout,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-panel__sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-right: 0;
+    padding-bottom: 16px;
+  }
+
+  .cars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brands-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .navbar-inner {
+    padding: 0 14px;
+    min-height: 66px;
+  }
+
+  .brand-logo__text strong {
+    font-size: 0.88rem;
+    letter-spacing: 0.1em;
+  }
+
+  .nav-actions {
+    gap: 5px;
+  }
+
+  .icon-action-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .section-block,
+  .hero-carousel {
+    padding: 34px 16px;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-grid,
+  .cars-grid,
+  .brands-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-card__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-carousel__slide {
+    padding: 20px;
+  }
+
+  .chat-msg {
+    max-width: 94%;
+  }
+
+  .modal-card {
+    padding: 18px;
+  }
+}
